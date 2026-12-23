@@ -31,6 +31,18 @@ nav_order: 5
 - Instructed 3D CAD modeling using Autodesk Fusion 360, including part modeling, patterning, drawings, advanced modeling techniques, assemblies, freeform modeling, rendering, and animation
 - Guided team design projects involving product selection, hands-on dissection and measurement, task decomposition, and 3D reconstruction; mentored students on challenging modeling problems and evaluated final reports and presentations
 
+<div class="row align-items-center mb-3">
+  <div class="col-md-4">
+    {% include figure.liquid path="assets/img/2026_SE101_FA26_BBE.jpeg" alt="Fall 2026 SE 101 lab section BBE" class="img-fluid rounded" zoomable=true %}
+  </div>
+  <div class="col-md-4">
+    {% include figure.liquid path="assets/img/2026_SE101_FA26_BBF.jpeg" alt="Fall 2026 SE 101 lab section BBF" class="img-fluid rounded" zoomable=true %}
+  </div>
+  <div class="col-md-4">
+    {% include figure.liquid path="assets/img/2026_SE101_FA26_Design_Project.png" alt="Fall 2026 SE 101 design project" class="img-fluid rounded" zoomable=true %}
+  </div>
+</div>
+
 ### Teaching Assistant
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
@@ -126,55 +138,40 @@ nav_order: 5
 
 ### Student Mentoring
 
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;">
-  <span style="font-size: 1.05rem;">
-    <strong style="font-size: 1.1rem; font-weight: 600;">Jiayi Zhao</strong> <em>(Ph.D. Student, UIUC)</em>
-  </span>
-  <strong style="font-size: 1.05rem; white-space: nowrap;">
-    Jan 2026 - Present
-  </strong>
+<div class="table-responsive">
+  <table class="table" aria-label="Student mentoring" style="min-width: 720px; color: inherit;">
+    <thead>
+      <tr>
+        <th scope="col" style="width: 20%;">Name &amp; Degree</th>
+        <th scope="col" style="width: 42%;">Research Topic</th>
+        <th scope="col" style="width: 18%;">Mentoring Period</th>
+        <th scope="col">Next Position</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for student in site.data.mentoring %}
+      <tr>
+        <th scope="row">{{ student.name | escape }}<br><span class="font-weight-normal">{{ student.degree | escape }}</span></th>
+        <td>
+          {{ student.topic | escape }}
+          {% if student.details and student.details.size > 0 %}
+          <details class="mt-1">
+            <summary>Mentoring &amp; outcomes</summary>
+            <ul class="pl-3 mb-0">
+              {% for detail in student.details %}
+              <li>{{ detail | escape }}</li>
+              {% endfor %}
+            </ul>
+          </details>
+          {% endif %}
+        </td>
+        <td>{{ student.period | escape }}</td>
+        <td>{{ student.next_position | default: "—" | escape }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
 </div>
-
-<div style="font-size: 1.0rem; margin: 0.15rem 0 0.2rem;">
-  <em>Digital-Twin-Based Inverse Diagnosis for Hydraulic Drivetrain Remanufacturing</em>
-</div>
-
-- Primary technical advisor for research methodology, guiding digital-twin framework design, similarity-based diagnostic approach, and trustworthy decision-making methods
-- Co-first-authored ASME IDETC 2026 conference paper (accepted); journal paper on trustworthy diagnosis in preparation
-
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;">
-  <span style="font-size: 1.05rem;">
-    <strong style="font-size: 1.1rem; font-weight: 600;">Jingsen Yang</strong> <em>(M.S., UIUC)</em>
-  </span>
-  <strong style="font-size: 1.05rem; white-space: nowrap;">
-    Nov 2025 - Present
-  </strong>
-</div>
-
-<div style="font-size: 1.0rem; margin: 0.15rem 0 0.2rem;">
-  <em>Multi-fidelity Surrogate Modeling and Data Fusion based on Foundational Tabular Model</em>
-</div>
-
-- Primary technical advisor for surrogate modeling, data processing, and methodological development
-- Thesis and conference paper in preparation
-
-
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap;">
-  <span style="font-size: 1.05rem;">
-    <strong style="font-size: 1.1rem; font-weight: 600;">Yanbin Luo</strong> <em>(M.S., UIUC)</em>
-  </span>
-  <strong style="font-size: 1.05rem; white-space: nowrap;">
-    Jul 2025 - May 2026
-  </strong>
-</div>
-
-<div style="font-size: 1.0rem; margin: 0.15rem 0 0.2rem;">
-  <em>Experimental Degradation Modeling of High-Electron-Mobility Transistors (HEMTs) under Extreme Operating Conditions</em>
-</div>
-
-- Primary technical advisor for experimental design, data processing, and degradation modeling
-- Guided master's thesis and IISE conference paper preparation (accepted and presented)
 
 <!-- For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
 

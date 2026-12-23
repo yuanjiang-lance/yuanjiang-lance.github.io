@@ -20,14 +20,16 @@ $(document).ready(function () {
   // bootstrap-toc
   if ($("#toc-sidebar").length) {
     // remove related publications years from the TOC
-    $(".publications h2").each(function () {
+    $(".publications:not(#publication-years) h2").each(function () {
       $(this).attr("data-toc-skip", "");
     });
     var navSelector = "#toc-sidebar";
     var $myNav = $(navSelector);
-    Toc.init($myNav);
+    const years = $("#publication-years > h2.bibliography");
+    Toc.init(years.length ? { $nav: $myNav, $scope: years } : $myNav);
     $("body").scrollspy({
       target: navSelector,
+      offset: years.length ? 80 : 10,
     });
   }
 

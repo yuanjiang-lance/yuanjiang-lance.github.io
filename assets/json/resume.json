@@ -241,6 +241,8 @@
     {
       "name": "Conference Leadership",
       "keywords": [
+        "Technical Program Committee Member, PHM Society Conference, 2026–Present",
+        "Session Chair, Physics-Informed, Hybrid, and Model-Based PHM, PHM Society Conference, 2026",
         "Session Chair, Prognostics and Reliability in Power and Energy Systems, IISE Annual Conference & Expo, 2026"
       ]
     },
@@ -259,6 +261,7 @@
         "Reliability Engineering & System Safety",
         "Mechanical Systems and Signal Processing",
         "Engineering Applications of Artificial Intelligence",
+        "ASME Journal of Mechanical Design",
         "Expert Systems with Applications",
         "IEEE Transactions on Reliability",
         "IEEE Transactions on Instrumentation & Measurement",
@@ -312,6 +315,9 @@
       "type": "journal",
       "title": "Iterative dispersive Vold-Kalman filter with local adaptive bandwidth for dispersive signal decomposition in structural health monitoring",
       "venue": "IEEE Transactions on Industrial Informatics",
+      "volume": "22",
+      "issue": "11",
+      "pages": "9633-9644",
       "year": "2026",
       "doi": "10.1109/TII.2026.3702939",
       "authors": [
@@ -359,7 +365,7 @@
     },
     {
       "type": "journal",
-      "title": "Uncertainty Quantification of Additively Manufactured Architected Cellular Materials for Energy Absorption Applications",
+      "title": "Uncertainty quantification of additively manufactured architected cellular materials for energy absorption applications",
       "venue": "ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part B: Mechanical Engineering",
       "volume": "11",
       "issue": "3",
@@ -378,7 +384,7 @@
     },
     {
       "type": "journal",
-      "title": "Integrating Heat Transfer and Control Optimization: A Comprehensive Review of Battery Thermal Management Systems",
+      "title": "Integrating heat transfer and control optimization: A comprehensive review of battery thermal management systems",
       "venue": "Journal of Energy Storage",
       "volume": "131",
       "year": "2025",
@@ -401,7 +407,7 @@
     },
     {
       "type": "journal",
-      "title": "Multi-fidelity Physics-informed Convolutional Neural Network for Heat Map Prediction of Battery Packs",
+      "title": "Multi-fidelity physics-informed convolutional neural network for heat map prediction of battery packs",
       "venue": "Reliability Engineering & System Safety",
       "volume": "256",
       "year": "2025",
@@ -419,7 +425,7 @@
     },
     {
       "type": "journal",
-      "title": "Enhanced Sparse LPV-ARMA Model with Ensemble Basis Functions for Mechatronic Transmission Fault Detection Under Variable Speed Conditions",
+      "title": "Enhanced sparse LPV-ARMA model with ensemble basis functions for mechatronic transmission fault detection under variable speed conditions",
       "venue": "IEEE Internet of Things Journal",
       "volume": "12",
       "issue": "11",
@@ -437,7 +443,7 @@
     },
     {
       "type": "journal",
-      "title": "Sparse LPV-ARMA Model for Non-Stationary Vibration Representation and Its Application on Gearbox Tooth Crack Detection Under Variable Speed Conditions",
+      "title": "Sparse LPV-ARMA model for non-stationary vibration representation and its application on gearbox tooth crack detection under variable speed conditions",
       "venue": "Mechanical Systems and Signal Processing",
       "volume": "224",
       "year": "2025",
@@ -453,7 +459,7 @@
     },
     {
       "type": "journal",
-      "title": "An Iterative Adaptive Vold-Kalman Filter for Non-Stationary Signal Decomposition in Mechatronic Transmission Fault Diagnosis Under Variable Speed Conditions",
+      "title": "An iterative adaptive Vold-Kalman filter for non-stationary signal decomposition in mechatronic transmission fault diagnosis under variable speed conditions",
       "venue": "IEEE Transactions on Industrial Informatics",
       "volume": "20",
       "issue": "8",
@@ -468,7 +474,7 @@
     },
     {
       "type": "journal",
-      "title": "An Iterative Frequency-Domain Envelope-Tracking Filter for Dispersive Signal Decomposition in Structural Health Monitoring",
+      "title": "An iterative frequency-domain envelope-tracking filter for dispersive signal decomposition in structural health monitoring",
       "venue": "Mechanical Systems and Signal Processing",
       "volume": "179",
       "year": "2022",
@@ -477,6 +483,52 @@
       "authors": [
         { "name": "Yuan Jiang", "self": true },
         { "name": "Gang Niu" }
+      ]
+    },
+    {
+      "type":"conference",
+      "title": "Physics-informed self-cross attention operator network for heat map prediction in large-scale battery thermal management systems",
+      "venue": "ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC-CIE 2026)",
+      "location": "Houston, TX, USA",
+      "date": "24 Aug. 2026",
+      "pages": "10 Pages",
+      "doi": "10.1115/DETC2026-195037",
+      "authors": [
+        { "name": "Yuan Jiang", "self": true },
+        { "name": "Pingfeng Wang" }
+      ],
+      "remarks": [
+        "ASME DAC Johnson Controls Best Paper Award (1st out of 107)"
+      ]
+    },
+    {
+      "type": "conference",
+      "title": "From local to global: CNN surrogates for scaling layout-resolved temperature prediction in battery thermal management",
+      "venue": "ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC-CIE 2026)",
+      "location": "Houston, TX, USA",
+      "date": "24 Aug. 2026",
+      "pages": "9 Pages",
+      "doi": "10.1115/DETC2026-194291",
+      "authors": [
+        { "name": "Yulun Wu" },
+        { "name": "Yuan Jiang", "self": true },
+        { "name": "Yumeng Li" },
+        { "name": "Pingfeng Wang" }
+      ]
+    },
+    {
+      "type": "conference",
+      "title": "A digital-twin-based framework for inverse diagnosis of wet clutch hydraulic pressure signals using time-series similarity matching",
+      "venue": "ASME International Design Engineering Technical Conferences & Computers and Information in Engineering Conference (IDETC-CIE 2026)",
+      "location": "Houston, TX, USA",
+      "date": "24 Aug. 2026",
+      "pages": "10 Pages",
+      "doi": "10.1115/DETC2026-195047",
+      "authors": [
+        { "name": "Jiayi Zhao", "equal": true },
+        { "name": "Yuan Jiang", "self": true, "equal": true },
+        { "name": "Yumeng Li" },
+        { "name": "Pingfeng Wang" }
       ]
     },
     {
@@ -502,10 +554,10 @@
     },
     {
       "type": "conference",
-      "title": "Physics-Informed Machine Learning Enhanced Battery Pack Optimization",
+      "title": "Physics-informed machine learning enhanced battery pack optimization",
       "venue": "IEEE/AIAA Transportation Electrification Conference and Electric Aircraft Technologies Symposium (ITEC+EATS 2025)",
       "location": "Anaheim, CA, USA",
-      "date": "18 June 2025",
+      "date": "18 Jun. 2025",
       "pages": "5 Pages",
       "doi": "10.1109/ITEC63604.2025.11098093",
       "authors": [
@@ -517,7 +569,7 @@
     },
     {
       "type": "conference",
-      "title": "Prognostics of Hall Thruster Erosion Using Multiphysics-Based Modeling and Machine Learning",
+      "title": "Prognostics of Hall thruster erosion using multiphysics-based modeling and machine learning",
       "venue": "Annual Reliability and Maintainability Symposium (RAMS 2025)",
       "location": "Destin, FL, USA",
       "date": "27 Jan. 2025",
@@ -532,7 +584,7 @@
     },
     {
       "type": "conference",
-      "title": "Physics-Informed Machine Learning for Battery Pack Thermal Management",
+      "title": "Physics-informed machine learning for battery pack thermal management",
       "venue": "Annual Reliability and Maintainability Symposium (RAMS 2025)",
       "location": "Destin, FL, USA",
       "date": "27 Jan. 2025",
@@ -547,7 +599,7 @@
     },
     {
       "type": "conference",
-      "title": "Transductive Transfer Learning Features for Prognostics and Health Management",
+      "title": "Transductive transfer learning features for prognostics and health management",
       "venue": "Annual Reliability and Maintainability Symposium (RAMS 2025)",
       "location": "Destin, FL, USA",
       "date": "27 Jan. 2025",
@@ -562,7 +614,7 @@
     },
     {
       "type": "conference",
-      "title": "Multiphysics Modeling and Simulation of Gas Sensor for NO₂ Detection",
+      "title": "Multiphysics modeling and simulation of gas sensor for NO₂ detection",
       "venue": "ASME International Mechanical Engineering Congress and Exposition (IMECE 2024)",
       "location": "Portland, OR, USA",
       "date": "17 Nov. 2024",
@@ -584,7 +636,7 @@
     },
     {
       "type": "conference",
-      "title": "Rail Local Damage Detection Based on Recursive Frequency-Domain Envelope Tracking Filter and Rail Impact Index",
+      "title": "Rail local damage detection based on recursive frequency-domain envelope tracking filter and rail impact index",
       "venue": "IEEE Global Reliability and Prognostics and Health Management (PHM 2022)",
       "location": "Yantai, China",
       "date": "13 Oct. 2022",
@@ -600,7 +652,7 @@
     },
     {
       "type": "conference",
-      "title": "A Tacholess Order Tracking Method Based on Extended Intrinsic Chirp Component Decomposition for Gears Under Large Speed Variation Conditions",
+      "title": "A tacholess order tracking method based on extended intrinsic chirp component decomposition for gears under large speed variation conditions",
       "venue": "Journal of Physics: Conference Series",
       "volume": "2184",
       "issue": "1",
@@ -615,7 +667,7 @@
     },
     {
       "type": "conference",
-      "title": "Intelligent Rolling Bearing Fault Diagnosis Under Variable Speed Conditions Without Tachometers",
+      "title": "Intelligent rolling bearing fault diagnosis under variable speed conditions without tachometers",
       "venue": "IEEE Global Reliability and Prognostics and Health Management (PHM 2021)",
       "location": "Nanjing, China",
       "date": "15 Oct. 2021",

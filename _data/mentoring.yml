@@ -1,0 +1,39 @@
+# Copy a record to add a student. Rows appear in file order.
+# Leave next_position empty if unknown. The details list is optional.
+
+- name: Jiayi Zhao
+  degree: Ph.D. Student, Industrial Engineering, UIUC
+  topic: Digital-Twin-Based Inverse Diagnosis for Hydraulic Drivetrain Remanufacturing
+  period: Jan 2026 – Oct 2026
+  next_position: ''
+  details:
+    - Guided the design of a digital twin framework and the development of similarity-based diagnosis and trustworthy decision-making
+    - Co-first-authored ASME IDETC 2026 conference paper; journal paper on trustworthy diagnosis in preparation
+
+- name: Jingsen Yang
+  degree: M.S. Student, Industrial Engineering, UIUC
+  topic: Multi-fidelity Surrogate Modeling and Data Fusion based on Tabular Foundation Model
+  period: Nov 2025 – Present
+  next_position: ''
+  details:
+    - Guided multi-fidelity modeling using physics-based simulations and tabular foundation models to predict battery thermal runaway
+    - Guided master's thesis and journal paper preparation
+
+- name: Yanbin Luo
+  degree: M.S., Industrial Engineering, UIUC
+  topic: Experimental Degradation Modeling of High-Electron-Mobility Transistors (HEMTs) under Extreme Operating Conditions
+  period: Jul 2025 – May 2026
+  next_position: Ph.D. Student, University of Illinois Urbana-Champaign
+  details:
+    - Guided experimental design, data processing, and degradation modeling
+    - Guided master's thesis and co-authored IISE conference paper 
+
+- name: Molly Chu
+  degree: B.S. Student, Industrial Engineering, UIUC
+  topic: Physics-Informed AI for Battery Pack Design Optimization
+  period: Sep 2026 – Present
+  next_position: ''
+  details:
+    - Guided the design and validation of a neural operator for predicting battery thermal runaway
+    - Received a UIUC ISE undergraduate research (REU) fellowship
+    - ASME IDETC conference paper in preparation
