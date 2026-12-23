@@ -9,7 +9,14 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
+  },{id: "nav-news",
+          title: "News",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/news/";
+          },
+        },{id: "nav-publications",
           title: "Publications",
           description: "Categorized in reverse chronological order. # indicates equal contribution.",
           section: "Navigation",
@@ -454,6 +461,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-honored-to-participate-in-the-phm-doctoral-symposium-and-receive-the-outstanding-presentation-award-trophy",
           title: 'Honored to participate in the PHM Doctoral Symposium and receive the Outstanding Presentation...',
+          description: "",
+          section: "News",},{id: "news-i-am-invited-to-join-the-technical-program-committee-for-the-phm-society-conference",
+          title: 'I am invited to join the Technical Program Committee for the PHM Society...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
