@@ -20,7 +20,7 @@ nav_order: 5
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
   <span style="font-size: 1.05rem; ">
-    Undergraduate Required (2 Lab Sections, 30 Students)
+    Undergraduate Core (2 Lab Sections, 30 Students)
   </span>
   <span style="font-size: 1.05rem">
     Fall 2026
@@ -56,7 +56,7 @@ nav_order: 5
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
   <span style="font-size: 1.05rem; ">
-    Undergraduate Required (100 Students)
+    Undergraduate Core (100 Students)
   </span>
   <span style="font-size: 1.05rem">
     Spring 2026
